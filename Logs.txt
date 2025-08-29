@@ -1,0 +1,4 @@
+
+Aug 25 10:30:01 ubuntu sshd[1023]: Failed password for invalid user admin from 192.168.1.50 port 56789 ssh2
+Aug 25 10:30:05 ubuntu sshd[1025]: Failed password for invalid user admin from 192.168.1.50 port 56790 ssh2
+Aug 25 10:30:10 ubuntu sshd[1027]: Failed password for invalid user admin from 192.168.1.50 port 56791 ssh2
